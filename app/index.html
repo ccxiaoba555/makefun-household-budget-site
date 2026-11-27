@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Monthly Hearth — Household Budget</title>
+<meta name="description" content="The Monthly Hearth is a household budget site: monthly budgets, a transaction ledger, savings goals and plain-English reports for one family's money.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <p class="brand"><span class="flame">◆</span> The Monthly Hearth</p>
+    <p class="tagline">One family's money, kept by the fire — planned, tracked, and saved.</p>
+  </div>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a class="nav-link active" href="#/">Dashboard</a>
+    <a class="nav-link" href="#/budgets">Budgets</a>
+    <a class="nav-link" href="#/transactions">Transactions</a>
+    <a class="nav-link" href="#/reports">Reports</a>
+    <a class="nav-link" href="#/goals">Goals</a>
+  </nav>
+</header>
+<main id="view" aria-live="polite"></main>
+<footer class="site-footer">
+  <p>The Monthly Hearth — a demo household budget. Sample figures for the Alvarez household; your edits are saved in this browser only.</p>
+  <p><button class="link-button" id="reset-demo" type="button">Reset demo data</button> · Take-home pay $6,850 a month · Savings target 20%</p>
+</footer>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
